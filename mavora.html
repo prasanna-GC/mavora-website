@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="theme-color" content="#7C3AED"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mavora – Automate Your Marketing from Idea to Growth</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--p:#7C3AED;--p2:#5B21B6;--mid:#211B35;--bg:#F8F7FC;--w:#fff;--t2:#5a5670;--bd:#E9E5F1;--lp:#F0EBFF;--grad:linear-gradient(135deg,#7C3AED,#4C1D95);--sec:88px;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--mid);font:400 16px/1.7 Lexend,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,h4{font-family:Lora,Georgia,serif;margin:0;line-height:1.15;font-weight:600}
+h1{font-size:clamp(38px,6vw,68px)}h2{font-size:clamp(30px,4vw,46px)}h3{font-size:19px}
+p{margin:0}a{color:inherit;text-decoration:none}ul,ol{margin:0;padding:0;list-style:none}
+em{font-style:normal;display:inline-grid;place-items:center;flex:none}
+.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
+.c{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:var(--sec) 0}section.alt{background:linear-gradient(180deg,var(--w),var(--bg))}
+.hd{text-align:center;margin-bottom:40px}.sub{color:var(--p2);font-weight:600;margin-top:12px;font-size:17px}
+.cp{color:var(--t2);max-width:860px;margin:22px auto 0}.cp p+p{margin-top:12px}.cp strong,.g{color:var(--p2);font-weight:600}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;border:1px solid var(--bd);background:var(--w);border-radius:999px;font-size:13px;font-weight:500;margin-bottom:22px;box-shadow:0 4px 14px rgba(139,92,246,.1)}.pill .i{width:16px;height:16px;color:var(--p)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;font:500 15px Lexend,system-ui,sans-serif;border:1px solid var(--p);background:var(--p);color:#fff;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(139,92,246,.35)}.btn.o{background:var(--w);color:var(--mid)}.btn .i{width:18px;height:18px}
+:focus-visible{outline:2px solid var(--p);outline-offset:3px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.dk{background:linear-gradient(155deg,#43308f,#1c1438);border:1px solid rgba(167,139,250,.55);border-radius:20px;color:#fff;box-shadow:0 20px 44px rgba(75,47,168,.28),inset 0 1px 0 rgba(255,255,255,.18)}
+.ib{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#8B5CF6,#5B21B6);color:#fff;flex:none;box-shadow:0 6px 16px rgba(139,92,246,.4)}.ib .i{width:22px;height:22px}
+.mut{color:#b9b3cc;font-size:12px}.tag{display:inline-block;font-size:11px;padding:2px 10px;border-radius:999px;background:var(--lp);color:var(--p2);font-weight:500;white-space:nowrap}.tag.g2{background:#E3F6EB;color:#1E8A4F}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:.3s}.nav.sc{background:rgba(248,247,252,.88);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--bd)}
+.nav .c{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font:600 26px Lora,serif;display:flex;align-items:center;gap:8px}.logo em{width:34px;height:34px;border-radius:10px;background:var(--grad);color:#fff}.logo .i{width:20px;height:20px;stroke-width:2.4}
+.links{display:flex;gap:30px;font-size:14px}.links a{display:flex;align-items:center;gap:2px}.links a:hover{color:var(--p)}.links .i{width:14px;height:14px}
+.act{display:flex;align-items:center;gap:22px;font-size:14px}.act .btn{padding:9px 20px;font-size:14px}
+.mb{display:none;place-items:center;background:var(--w);border:1px solid var(--bd);border-radius:12px;width:44px;height:44px;cursor:pointer;color:var(--mid)}
+.hero{padding-top:104px;text-align:center;background:radial-gradient(55% 45% at 50% 0%,rgba(139,92,246,.22),transparent 70%)}
+.hero h1 span{color:var(--p)}.lead{color:var(--t2);max-width:640px;margin:22px auto 0;font-size:17px}
+.cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:26px 0 44px}
+.hc{position:relative;display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:16px;align-items:center;max-width:1040px;margin:0 auto;text-align:left}
+.hc .dk{padding:16px}.hc .l{transform:rotate(-3deg)}.hc .r{display:grid;gap:14px;transform:rotate(2.5deg)}.hc .r .dk{display:flex;gap:12px;align-items:center}
+.wf li{display:flex;align-items:center;gap:10px;font-size:13px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}.wf li:last-child{border:0}.wf .ib{width:30px;height:30px;border-radius:9px}.wf .ib .i{width:16px;height:16px}
+.ok{margin-left:auto;width:20px;height:20px;border-radius:50%;background:#22c55e;display:grid;place-items:center;flex:none}.ok .i{width:12px;height:12px;stroke-width:3}
+.big{font:600 26px Lora,serif;line-height:1.2}.up{color:#4ade80;font-size:13px;font-weight:500}
+.chart{width:100%;height:auto;display:block}.lnp{fill:none;stroke:#C4B0FB;stroke-width:3;stroke-dasharray:700;stroke-dashoffset:700;transition:stroke-dashoffset 2.2s ease}.in .lnp,.lnp.in{stroke-dashoffset:0}
+.bt{position:absolute;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;color:#fff;font:600 20px Lexend,sans-serif;box-shadow:0 10px 24px rgba(33,27,53,.25);z-index:2;animation:fy 6s ease-in-out infinite;border:2px solid rgba(255,255,255,.35)}.bt .i{width:28px;height:28px;stroke-width:2}
+@keyframes fy{50%{translate:0 -10px}}
+.st4{display:grid;grid-template-columns:repeat(4,1fr);gap:44px;max-width:1000px;margin:36px auto 0}
+.stp{position:relative;text-align:center;padding:44px 16px 22px;margin-top:20px}.stp .ib{position:absolute;top:-22px;left:50%;translate:-50%;width:60px;height:60px;border-radius:18px}.stp .ib .i{width:30px;height:30px}
+.stp h3{margin-bottom:6px}.stp p{font-size:13px;color:#d4cdee}
+.stp:not(:last-child)::after{content:"";position:absolute;right:-34px;top:50%;width:24px;height:24px;border-radius:50%;background:var(--p) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/14px no-repeat}
+.eco{position:relative;display:grid;grid-template-columns:1fr 200px 1fr;gap:24px;align-items:center;max-width:1050px;margin:0 auto}
+.eco svg.cn{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.cn path{fill:none;stroke:var(--p);stroke-width:1.5;stroke-dasharray:5 6;vector-effect:non-scaling-stroke;animation:fl 1.6s linear infinite}@keyframes fl{to{stroke-dashoffset:-22}}
+.col{display:grid;gap:22px}.nd{display:flex;gap:14px;align-items:center;padding:16px;position:relative;z-index:1}.nd h3{font-size:17px;margin-bottom:2px}.nd p{font-size:12px;color:#d4cdee;line-height:1.5}
+.hub{position:relative;z-index:1;justify-self:center;width:140px;height:140px;border-radius:38px;background:var(--grad);display:grid;place-items:center;color:#fff;box-shadow:0 0 0 14px var(--lp),0 20px 50px rgba(139,92,246,.4)}.hub .i{width:64px;height:64px;stroke-width:2.4}
+.col3{display:grid;grid-template-columns:1.1fr 1.4fr 1.2fr;gap:22px;align-items:start;max-width:1100px;margin:0 auto}
+.wrap{text-align:center}.lab{display:inline-flex;gap:6px;align-items:center;margin-top:12px;background:var(--mid);color:#fff;padding:4px 14px;border-radius:999px;font-size:12px;font-weight:500}.lab .i{width:14px;height:14px}
+.pos{padding:22px;min-height:330px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;text-align:left}
+.pos h3{font-size:32px;line-height:1.05;margin-top:14px}.pos .bg{position:absolute;right:-18px;bottom:-12px;opacity:.3}.pos .bg .i{width:190px;height:190px;stroke-width:1}
+.pos .btn{background:#fff;color:var(--mid);border-color:#fff;padding:8px 18px;font-size:13px;align-self:flex-start;position:relative}
+.mini{padding:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;font:600 18px/1.2 Lora,serif;min-height:104px;text-align:left}.mini .i{width:44px;height:44px;stroke-width:1.5;color:#C4B0FB}.mini.lt{background:var(--lp);color:var(--mid);border-color:#d9ccfb}.mini.lt .i{color:var(--p2)}
+.reel{border-radius:20px;background:linear-gradient(180deg,#C4B0FB,#8B5CF6 55%,#211B35);min-height:210px;display:grid;place-items:center;position:relative;color:#fff;box-shadow:0 20px 44px rgba(75,47,168,.28)}.reel .pl{width:54px;height:54px;border-radius:50%;background:rgba(33,27,53,.7);display:grid;place-items:center}.reel .t{position:absolute;right:12px;bottom:12px;font-size:11px;background:rgba(33,27,53,.7);padding:2px 8px;border-radius:999px}
+.cap{padding:16px;text-align:left;margin-top:16px}.cap h3{font-size:16px;display:flex;gap:8px;align-items:center}.cap .i{width:20px;height:20px;color:#C4B0FB}.ln{height:8px;border-radius:4px;background:rgba(255,255,255,.2);margin-top:10px}.hsh{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.hsh .tag{background:rgba(255,255,255,.14);color:#e4dcf7}
+.sw{display:flex;gap:8px;align-items:center;padding:12px 16px;margin-top:16px;font-size:12px}.sw s{width:24px;height:24px;border-radius:8px;display:block;text-decoration:none}.sw b{font:600 18px Lora,serif;margin:0 4px}
+.cw{display:grid;grid-template-columns:190px 1fr;gap:22px;max-width:1100px;margin:0 auto;align-items:center}
+.pl2{display:grid;gap:12px}.pl2 div{display:flex;align-items:center;gap:12px;padding:10px 14px;font-size:14px;font-weight:500;border-radius:16px}.pl2 .ib{width:34px;height:34px;border-radius:10px}.pl2 .ib .i{width:18px;height:18px}
+.app{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:12px;border-radius:24px}
+.sd{color:#cfc7e6;font-size:12px;padding:8px}.sd div{display:flex;gap:8px;align-items:center;padding:8px;border-radius:8px;margin-top:4px}.sd .on{background:var(--p);color:#fff}.sd .i{width:15px;height:15px}.sd .logo{color:#fff;font-size:18px;margin-bottom:12px;padding:0}.sd .logo em{width:26px;height:26px}.sd .logo .i{width:16px;height:16px}
+.cl{background:var(--bg);border-radius:16px;padding:16px;color:var(--mid)}.ch2{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}.ch2 b{font:600 18px Lora,serif}
+.seg{display:flex;border:1px solid var(--bd);border-radius:8px;overflow:hidden;font-size:11px}.seg span{padding:4px 12px;background:var(--w)}.seg .on{background:var(--p);color:#fff}
+.gr{display:grid;grid-template-columns:repeat(7,1fr);gap:1px;background:var(--bd);border:1px solid var(--bd);border-radius:10px;overflow:hidden;font-size:10px}.gr>div{background:var(--w);min-height:74px;padding:4px}.gr .h{min-height:0;text-align:center;background:var(--lp);color:var(--t2);font-weight:500}
+.th{height:26px;border-radius:6px;margin:3px 0;display:grid;place-items:center;color:#fff;font-weight:600;opacity:0;transform:scale(.85);transition:.4s var(--d)}.th .i{width:14px;height:14px}.in .th{opacity:1;transform:none}.st2{font-size:9px;padding:1px 6px;border-radius:999px;display:inline-block;background:#E3F6EB;color:#1E8A4F}.st2.s{background:var(--lp);color:var(--p2)}
+.flow{display:flex;align-items:center;justify-content:center;max-width:760px;margin:44px auto 0;position:relative}.flow::before{content:"";position:absolute;left:12%;right:12%;top:26px;height:2px;background:var(--bd)}
+.flow::after{content:"";position:absolute;left:12%;right:12%;top:26px;height:2px;background:var(--p);transform:scaleX(0);transform-origin:left;transition:transform 1.6s ease .3s}.flow.in::after{transform:none}
+.flow>div{flex:1;text-align:center;position:relative;z-index:1;font-size:13px;font-weight:500}.flow .ib{margin:0 auto 8px;width:52px;height:52px;border-radius:50%}
+.sp{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tx>p{color:var(--t2)}.tx>p.g{color:var(--p2)}.tx>p+p{margin-top:12px}
+.ol{counter-reset:o;margin-top:20px}.ol li{counter-increment:o;position:relative;padding-left:42px;margin:12px 0;color:var(--t2);font-size:15px}
+.ol li::before{content:counter(o);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:var(--lp);color:var(--p2);display:grid;place-items:center;font-size:12px;font-weight:600}.ol b{color:var(--mid);font-weight:600}
+.mock{position:relative;padding:16px}.mock .bar{display:flex;gap:6px;margin-bottom:12px}.mock .bar b{width:9px;height:9px;border-radius:50%;background:#7a6bb0}
+.in2{background:rgba(255,255,255,.08);border-radius:14px;padding:16px}.k3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.k3 div{background:rgba(255,255,255,.08);border-radius:12px;padding:10px;font-size:11px;color:#b9b3cc}.k3 b{display:block;font:600 18px Lora,serif;color:#fff}
+.bars{display:flex;gap:8px;align-items:flex-end;height:90px;margin-top:12px}.bars i{flex:1;background:linear-gradient(180deg,#8B5CF6,#5B21B6);border-radius:6px 6px 0 0;height:var(--h);transform:scaleY(0);transform-origin:bottom;transition:transform .9s ease var(--d)}.in .bars i{transform:none}
+.fl3{display:flex;gap:8px;margin-bottom:12px;align-items:center;justify-content:center}.fl3 .ib{width:40px;height:40px;border-radius:12px}.fl3 .ib .i{width:18px;height:18px}.fl3 .a{color:#C4B0FB}.fl3 .a .i{width:16px;height:16px}
+.badge{position:absolute;right:-12px;top:-16px;width:58px;height:58px;border-radius:18px;background:var(--p);display:grid;place-items:center;box-shadow:0 10px 24px rgba(139,92,246,.45);color:#fff}.badge .i{width:28px;height:28px}
+.cm{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12)}.cm:last-child{border:0}
+.donut{width:96px;height:96px;flex:none}
+.integ{position:relative;display:grid;place-items:center;min-height:320px}.integ .bt{border-radius:18px}
+.wh{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px}.wh div{border-radius:16px;background:rgba(255,255,255,.08);display:grid;place-items:center;gap:6px;padding:22px 10px;font-size:13px;font-weight:500;text-align:center}.wh .i{width:44px;height:44px;stroke-width:1.5;color:#C4B0FB}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1040px;margin:0 auto;align-items:stretch}
+.bsw{display:flex;justify-content:center;margin:0 0 44px}.bsw div{display:inline-flex;padding:4px;background:var(--w);border:1px solid var(--bd);border-radius:999px}
+.bsw button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:8px;align-items:center;padding:8px 20px;border-radius:999px;font:500 14px Lexend,system-ui,sans-serif;color:var(--t2);transition:background .2s,color .2s}
+.bsw button.on{background:var(--mid);color:#fff}.bsw button:focus-visible{outline:2px solid var(--p);outline-offset:2px}
+.bsw small{font-size:11px;font-weight:500;color:#1E8A4F;background:#E3F6EB;padding:1px 8px;border-radius:999px}
+.pc{background:var(--w);border:1px solid var(--bd);border-radius:20px;padding:32px;display:flex;flex-direction:column;position:relative}
+.pc.rec{border:2px solid var(--p);padding:31px;box-shadow:0 16px 40px rgba(33,27,53,.1)}
+.pc h4{font:600 22px Lora,serif}.pc .for{color:var(--t2);font-size:14px;margin-top:4px}
+.pc .price{display:flex;align-items:baseline;gap:6px;margin-top:24px}.pc .price b{font:600 48px/1 Lora,serif;letter-spacing:-.02em}.pc .price span{color:var(--t2);font-size:14px}
+.pc .bill{color:var(--t2);font-size:13px;margin-top:6px;min-height:20px}
+.pc .btn{justify-content:center;width:100%;margin:28px 0 0;padding:14px}.pc .btn.o{border-color:#cfc6e6}.pc .btn.o:hover{border-color:var(--mid);box-shadow:none}
+.pc .inc{font-size:13px;font-weight:600;padding-top:24px;border-top:1px solid var(--bd)}
+.pc ul{margin-top:8px;flex:1}.pc li{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin:12px 0;color:var(--t2);line-height:1.5}
+.pc li em{width:18px;height:18px;margin-top:2px;color:var(--mid)}.pc.rec li em{color:var(--p)}.pc li .i{width:16px;height:16px;stroke-width:2.4}
+.pop{position:absolute;left:50%;top:-13px;translate:-50% 0;background:var(--p);color:#fff;border-radius:999px;font-size:12px;font-weight:500;padding:4px 14px;white-space:nowrap}
+.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1100px;margin:0 auto}
+.tc{background:var(--w);border:1px solid var(--bd);border-radius:20px;padding:24px;box-shadow:0 6px 24px rgba(33,27,53,.06);display:flex;flex-direction:column}.tc .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.tc .ib{width:36px;height:36px;border-radius:11px}.stars{display:flex;gap:2px;color:#F5B301}.stars .i{width:16px;height:16px;fill:currentColor;stroke:none}
+.tc p{flex:1;font-size:15px;color:var(--t2)}.by{display:flex;gap:12px;align-items:center;border-top:1px solid var(--bd);margin-top:16px;padding-top:16px}.av{width:44px;height:44px;flex:none;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font:600 16px Lexend,sans-serif}.by b{display:block;font-weight:600}.by div span{font-size:13px;color:var(--t2)}
+.fqw{display:grid;grid-template-columns:.7fr 1.3fr;gap:48px;align-items:center;max-width:1100px;margin:0 auto}.fqi{display:grid;place-items:center}.big2{width:190px;height:190px;border-radius:54px;background:var(--grad);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 18px var(--lp),0 24px 50px rgba(139,92,246,.35);rotate:-6deg}.big2 .i{width:92px;height:92px;stroke-width:1.6}
+.q{background:var(--w);border:1px solid var(--bd);border-radius:18px;margin-bottom:12px;transition:border-color .2s,box-shadow .2s}.q.o{border-color:var(--p);box-shadow:0 12px 36px rgba(139,92,246,.16)}
+.q h3{font:inherit}.q button{all:unset;box-sizing:border-box;width:100%;display:flex;gap:14px;align-items:center;padding:16px;cursor:pointer;font:500 16px Lexend,system-ui,sans-serif}.q button:focus-visible{outline:2px solid var(--p)}.q .ib{width:40px;height:40px;border-radius:12px}.q .ch{margin-left:auto;transition:transform .3s;color:var(--p)}.q.o .ch{transform:rotate(180deg)}
+.a2{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}.q.o .a2{grid-template-rows:1fr}.a2>div{overflow:hidden}.a2 p{padding:0 16px 18px 70px;color:var(--t2);font-size:15px}
+.fin{background:var(--grad);border-radius:32px;padding:56px 48px;display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;color:#fff;max-width:1000px;margin:0 auto;box-shadow:0 30px 60px rgba(75,47,168,.3);position:relative}
+.fin h2 span{color:#D8C9FF}.fin p{color:#e6defa;margin:16px 0 24px}.fin .btn.o{background:transparent;color:#fff;border-color:#fff}.fin .btn:not(.o){background:#fff;color:var(--mid);border-color:#fff}
+.fin .art{display:grid;place-items:center}.fin .art em{width:150px;height:150px;border-radius:44px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);animation:fy 6s ease-in-out infinite}.fin .art .i{width:80px;height:80px;stroke-width:1.5}
+footer{background:var(--mid);color:#fff;padding:64px 0 24px}
+.fg4{display:grid;grid-template-columns:1.2fr 1fr 1.1fr 1.3fr;gap:32px}.fg4 h4{font:600 20px Lora,serif;margin-bottom:14px}
+.fg4 li{display:flex;gap:10px;align-items:center;margin:10px 0;font-size:14px;color:#d8d1ee}.fg4 li .i{width:16px;height:16px}.fg4 a:hover{color:#fff;text-decoration:underline}
+.so{display:flex;gap:10px;margin-top:20px}.so a{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.12);display:grid;place-items:center;font-weight:600;font-size:14px}.so a:hover{background:var(--p)}.so .i{width:18px;height:18px}
+.ft{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:#d8d1ee}.ft a{margin-left:16px}
+.sm{font-size:13px;color:var(--t2)}.hid{position:absolute;width:0;height:0;overflow:hidden}
+.wu{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1160px;margin:0 auto}
+.wc{padding:26px 22px 22px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.wc:hover{transform:translateY(-6px);box-shadow:0 28px 56px rgba(75,47,168,.38),inset 0 1px 0 rgba(255,255,255,.18)}
+.wc .num{position:absolute;right:16px;top:8px;font:600 64px/1 Lora,serif;color:rgba(255,255,255,.07)}
+.wc .ib{width:54px;height:54px;border-radius:16px;margin-bottom:18px}.wc .ib .i{width:26px;height:26px}
+.wc h3{font-size:22px;margin-bottom:4px}.wc .tl{color:#C4B0FB;font-size:13px;font-weight:500;margin-bottom:14px}
+.wc>p{color:#d4cdee;font-size:14px;line-height:1.6}
+.wc ul{margin:16px 0 20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14)}.wc li{display:flex;gap:10px;align-items:center;font-size:13px;color:#e6defa;margin:8px 0}
+.wc li em{width:18px;height:18px;border-radius:50%;background:rgba(196,176,251,.25);color:#D8C9FF}.wc li .i{width:11px;height:11px;stroke-width:3.4}
+.wc .ft2{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px}.wc .ft2 a{font-size:13px;font-weight:500;display:inline-flex;gap:6px;align-items:center;color:#fff}.wc .ft2 a .i{width:14px;height:14px;transition:transform .2s}.wc .ft2 a:hover .i{transform:translateX(4px)}
+.wb{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1160px;margin:28px auto 0;padding:22px 26px;background:var(--w);border:1px solid var(--bd);border-radius:22px;box-shadow:0 6px 24px rgba(33,27,53,.06)}
+.wb div{display:flex;gap:12px;align-items:center;font-size:13px;color:var(--t2);line-height:1.45}.wb b{display:block;color:var(--mid);font-weight:600;font-size:14px}
+.wb .ib{width:40px;height:40px;border-radius:12px}.wb .ib .i{width:20px;height:20px}
+@media(max-width:1024px){.wu,.wb{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.wu,.wb{grid-template-columns:1fr}}
+.integ{min-height:400px}.integ svg.cn{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.integ .rg{position:absolute;left:50%;top:50%;translate:-50% -50%;border-radius:50%;border:1.5px dashed rgba(139,92,246,.3)}
+.integ .rg.a{width:56%;aspect-ratio:1}.integ .rg.b{width:92%;aspect-ratio:1;border-color:rgba(139,92,246,.16)}
+.integ .hub{width:124px;height:124px;border-radius:34px}.integ .hub .i{width:56px;height:56px}
+.it{position:absolute;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:8px;z-index:2}
+.it .bt{position:relative;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important}
+.it small{font-size:12px;font-weight:500;background:var(--w);border:1px solid var(--bd);border-radius:999px;padding:2px 12px;box-shadow:0 4px 12px rgba(139,92,246,.1)}
+.live{position:absolute;left:50%;bottom:-6px;translate:-50% 0;z-index:3;display:flex;gap:8px;align-items:center;font-size:12px;font-weight:500;background:var(--w);border:1px solid var(--bd);border-radius:999px;padding:6px 16px;box-shadow:0 8px 20px rgba(139,92,246,.14)}.live i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+@media(max-width:640px){.integ{min-height:340px}.it small{font-size:10px;padding:2px 8px}.integ .bt{width:44px;height:44px;border-radius:14px}}
+.col3{align-items:stretch}.wrap{display:flex;flex-direction:column;align-items:center}.wrap>:first-child{width:100%;flex:1}
+.pos .bg{right:-14px;top:-6px;bottom:auto;opacity:.16}.pos .bg .i{width:150px;height:150px}.pos h3{max-width:90%}
+.col3 .wrap:nth-child(2)>:first-child{align-content:stretch}
+.car{padding:16px;text-align:left}.car .slides{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.car .slides i{font:600 22px Lora,serif;font-style:normal;height:92px;border-radius:14px;display:grid;place-items:center;color:#fff;box-shadow:0 8px 18px rgba(33,27,53,.3)}
+.car .meta{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font:600 16px Lora,serif}.dots{display:flex;gap:6px}.dots s{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.3);display:block;text-decoration:none}.dots s:first-child{background:#C4B0FB;width:20px;border-radius:999px}
+.adc{padding:18px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:12px;background:linear-gradient(135deg,#8B5CF6,#4B2FA8)}.adc h3{font-size:22px;line-height:1.15}.adc .btn{background:#fff;color:var(--mid);border-color:#fff;padding:7px 18px;font-size:13px;align-self:flex-start}
+.reel{min-height:190px}
+.col3{--ia:url(https://images.unsplash.com/photo-1759932023688-9fa7516ddc6b?auto=format&fit=crop&q=70&w=900);--ib:url(https://images.unsplash.com/photo-1548610325-089358621944?auto=format&fit=crop&q=70&w=700);--ic:url(https://images.unsplash.com/photo-1636647677481-f134fda3f408?auto=format&fit=crop&q=70&w=700)}
+.pos{background:linear-gradient(180deg,rgba(28,20,56,.35),rgba(28,20,56,.94)),var(--ia) center/cover}.pos .bg{display:none}
+.reel{background:linear-gradient(180deg,rgba(139,92,246,.2),rgba(33,27,53,.88)),var(--ib) center/cover}
+.adc{background:linear-gradient(135deg,rgba(109,63,224,.88),rgba(28,20,56,.82)),var(--ic) center/cover}
+.car .slides i{background-size:cover!important;background-position:center!important;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.cr{text-align:center;font-size:12px;color:var(--t2);margin-top:20px}.cr a{text-decoration:underline}
+.wt{display:grid;grid-template-columns:.9fr 1.3fr;gap:24px;max-width:1100px;margin:0 auto;align-items:stretch}
+.wtabs{display:grid;gap:12px}
+.wtab{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:14px;align-items:center;padding:16px 18px;background:var(--w);border:1px solid var(--bd);border-radius:18px;transition:border-color .2s,box-shadow .2s,transform .2s}
+.wtab:hover{transform:translateX(4px)}.wtab:focus-visible{outline:2px solid var(--p);outline-offset:3px}
+.wtab b{display:block;font:600 18px Lora,serif;color:var(--mid)}.wtab small{display:block;font:400 13px/1.4 Lexend,system-ui,sans-serif;color:var(--t2);margin-top:2px}
+.wtab .ib{background:var(--lp);color:var(--p2);box-shadow:none}.wtab .chv{margin-left:auto;color:var(--p);opacity:0;transition:opacity .2s}
+.wtab.on{border-color:var(--p);box-shadow:0 12px 32px rgba(139,92,246,.18)}.wtab.on .ib{background:linear-gradient(135deg,#8B5CF6,#5B21B6);color:#fff}.wtab.on .chv{opacity:1}
+.wpanel{padding:36px;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:20px;min-height:420px}
+.wpanel::before{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(192,132,252,.45),transparent 70%)}
+.wpanel>*{position:relative}.wp-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.wpanel .ib{width:64px;height:64px;border-radius:20px}.wpanel .ib .i{width:32px;height:32px}
+.wpanel h3{font-size:34px}.wpanel .wd{color:#d4cdee;font-size:15px;margin-top:-8px}
+.wpanel ul li{display:flex;gap:12px;align-items:center;font-size:15px;margin:12px 0}.wpanel li em{width:22px;height:22px;border-radius:50%;background:rgba(196,176,251,.25);color:#D8C9FF}.wpanel li .i{width:12px;height:12px;stroke-width:3.4}
+.wsteps{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:14px;border-radius:16px;background:rgba(255,255,255,.08)}.wsteps span{font-size:13px;font-weight:500;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.12)}.wsteps .i{width:14px;height:14px;color:#C4B0FB}
+.wpanel .btn{align-self:flex-start;margin-top:auto;background:#fff;color:var(--mid);border-color:#fff}
+.wpanel.sw2{animation:wpf .45s ease}@keyframes wpf{from{opacity:0;transform:translateY(10px)}}
+@media(max-width:900px){.wt{grid-template-columns:1fr}.wtabs{grid-template-columns:1fr 1fr}.wtab small{display:none}.wtab .chv{display:none}.wpanel{min-height:0;padding:26px}.wpanel h3{font-size:28px}}
+@media(max-width:520px){.wtabs{grid-template-columns:1fr}}
+.tg .tc{transition:transform .3s,box-shadow .3s}.tg .tc:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(139,92,246,.18)}
+.tg .tc .by{gap:12px}.tc .by .tag{margin-left:auto}
+.tc:nth-child(3n+2) .av{background:linear-gradient(135deg,#22d3ee,#6D3FE0)}.tc:nth-child(3n) .av{background:linear-gradient(135deg,#C084FC,#4B2FA8)}
+.tg .tc.ft{grid-column:span 2;padding:34px;position:relative;overflow:hidden;justify-content:space-between}
+.tc.ft::before{content:"\201C";position:absolute;right:28px;top:-20px;font:700 200px/1 Lora,serif;color:rgba(255,255,255,.08)}
+.tc.ft>*{position:relative}.tc.ft p{font:500 24px/1.45 Lora,serif;color:#fff;flex:0 1 auto;margin:6px 0 22px}
+.tc.ft .by{border-color:rgba(255,255,255,.2)}.tc.ft .by b{color:#fff}.tc.ft .by div span{color:#d4cdee}.tc.ft .av{background:#fff!important;color:var(--p2)}
+.tc.ft .tag{background:rgba(255,255,255,.16);color:#fff}
+.rate{display:inline-flex;gap:10px;align-items:center;margin-top:16px;font-size:14px;color:var(--t2)}.rate .stars .i{width:18px;height:18px}
+@media(max-width:700px){.tg .tc.ft{grid-column:auto;padding:26px}.tc.ft p{font-size:19px}}
+.wtab{position:relative}
+.wt.auto .wtab.on::after{content:"";position:absolute;left:18px;right:18px;bottom:6px;height:3px;border-radius:3px;background:var(--p);transform-origin:left;animation:wpb 5s linear forwards}
+.wt.auto:hover .wtab.on::after,.wt.auto:focus-within .wtab.on::after{animation-play-state:paused}
+@keyframes wpb{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.whint{display:flex;gap:10px;align-items:center;justify-content:center;font-size:13px;font-weight:500;color:var(--p2);margin:-12px 0 24px}.whint i{width:8px;height:8px;border-radius:50%;background:var(--p);box-shadow:0 0 0 0 rgba(124,58,237,.5);animation:pls 1.8s infinite}
+@keyframes pls{70%{box-shadow:0 0 0 10px rgba(124,58,237,0)}100%{box-shadow:0 0 0 0 rgba(124,58,237,0)}}
+.top{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:60;width:48px;height:48px;border-radius:50%;border:0;background:var(--grad);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 28px rgba(76,29,149,.4);opacity:0;pointer-events:none;translate:0 14px;transition:opacity .3s,translate .3s,transform .2s}
+.top.show{opacity:1;pointer-events:auto;translate:none}.top:hover{transform:translateY(-3px)}.top .i{width:22px;height:22px;stroke-width:2.4}
+.tg .tc.ft{background:linear-gradient(155deg,#43308f,#1c1438);border-color:rgba(167,139,250,.55);color:#fff;box-shadow:0 20px 44px rgba(75,47,168,.28),inset 0 1px 0 rgba(255,255,255,.18)}
+.tg .tc.ft:hover{box-shadow:0 26px 54px rgba(75,47,168,.4),inset 0 1px 0 rgba(255,255,255,.18)}
+.tc .by{flex-wrap:wrap}.tc .by>div{flex:1;min-width:150px}.tc .by .tag{flex:none}
+.tc.ft .stars{color:#FBBF24}
+.tg .tc.ft{grid-column:auto;padding:24px}.tc.ft p{font-size:17px;line-height:1.6}.tc.ft::before{font-size:140px;right:16px;top:-10px}
+.tg{align-items:stretch}.tg .tc{padding:28px;transform:none}.tg .tc:hover{transform:translateY(-4px)}
+.tg .tc .row{margin-bottom:18px}.tg .tc p{flex:1;font-size:16px;line-height:1.7;color:var(--mid)}
+.tg .tc .by{margin-top:24px;flex-wrap:nowrap}.tg .tc .by>div{min-width:0}
+.gr>div{display:flex;flex-wrap:wrap;align-content:flex-start;align-items:center;gap:6px;padding:6px 8px}
+.gr .h{justify-content:center;padding:4px}.dn{flex:0 0 100%;font-weight:500;line-height:1.2}
+.gr .th{width:28px;height:28px;margin:0;flex:none;border-radius:8px}.gr .st2{flex:none}
+@media(max-width:700px){.gr .th{width:20px;height:20px;border-radius:6px}.gr>div{padding:4px}}
+@media(max-width:1024px){:root{--sec:64px}.links{display:none}.mb{display:grid}.nav.op{background:var(--bg)}.nav.op .links{display:flex;flex-direction:column;position:absolute;top:calc(72px + env(safe-area-inset-top,0px));left:0;right:0;background:var(--bg);padding:24px;border-bottom:1px solid var(--bd);gap:16px}.act .lg{display:none}
+.hc,.col3,.sp,.fqw,.fin{grid-template-columns:1fr}.hc .l,.hc .r{transform:none}.hc .r{grid-template-columns:1fr 1fr}.bt.hf{display:none}.cw{grid-template-columns:1fr}.pl2{grid-template-columns:repeat(4,1fr)}.pl2 div{flex-direction:column;text-align:center;font-size:12px}.tg{grid-template-columns:1fr 1fr}.fg4{grid-template-columns:1fr 1fr}.fqi{display:none}.eco{grid-template-columns:1fr}.eco .cn{display:none}.hub{order:-1}}
+@media(max-width:900px){.pg{grid-template-columns:1fr;max-width:460px}}
+@media(max-width:700px){:root{--sec:48px}.st4{grid-template-columns:1fr 1fr;gap:36px 22px}.stp::after{display:none!important}.tg,.fg4{grid-template-columns:1fr}.hc .r{grid-template-columns:1fr}.pl2{grid-template-columns:1fr 1fr}.app{grid-template-columns:1fr}.sd{display:none}.gr>div{min-height:50px}.th{height:18px}.st2{display:none}.fin{padding:40px 24px}.a2 p{padding-left:16px}.act .btn{padding:8px 14px}.cta .btn{width:100%;justify-content:center}.ft{flex-direction:column}.ft a{margin:0 16px 0 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.lnp{stroke-dashoffset:0}.th,.bars i{opacity:1;transform:none}.flow::after{transform:none}}
+
+.eco{align-items:stretch}
+.eco .col{grid-auto-rows:1fr;gap:20px}
+.eco .nd{padding:20px 22px;gap:16px;transition:transform .3s,box-shadow .3s,border-color .3s}
+.eco .nd:hover{transform:translateY(-4px);border-color:rgba(196,176,251,.85);box-shadow:0 26px 52px rgba(75,47,168,.38),inset 0 1px 0 rgba(255,255,255,.18)}
+.eco .nd .ib{width:50px;height:50px;border-radius:15px}
+.eco .nd h3{font-size:18px;margin-bottom:4px}
+.eco .nd p{font-size:13px;line-height:1.55}
+.eco .hub{align-self:center}
+@media(max-width:1024px){.eco .col{grid-auto-rows:auto}}
+.pc .inc{border-top:0;padding-top:0;margin-top:28px}
+.pg>*{min-width:0}
+@media(max-width:1024px){.pc{padding:26px}.pc.rec{padding:25px}.pc .price b{font-size:42px}}
+@media(max-width:900px){.pg{max-width:460px;width:100%;gap:32px}.pop{top:-13px}}
+@media(max-width:520px){.pc{padding:24px}.pc.rec{padding:23px}.pc .price b{font-size:38px}.pc .btn{margin:22px 0 0}.bsw{margin-bottom:36px}.bsw button{padding:8px 14px;font-size:13px}.bsw small{display:none}}
+/* How It Works: light cards, one accent */
+.stp{background:var(--w);border:1px solid var(--bd);color:var(--mid);box-shadow:0 1px 2px rgba(33,27,53,.04);padding:48px 20px 24px;transition:opacity .7s ease,transform .3s ease,border-color .3s,box-shadow .3s}
+.stp:hover{transform:translateY(-3px);border-color:#cfc6e6;box-shadow:0 12px 28px rgba(33,27,53,.07)}
+.stp .ib{background:var(--lp);color:var(--p2);border:1px solid #e2d9fb;box-shadow:none}
+.stp p{color:var(--t2);font-size:14px}
+.stp:not(:last-child)::after{background-color:var(--w);border:1px solid var(--bd);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235a5670' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E")}
+/* Ecosystem: light cards, calm connectors */
+.eco .nd{background:var(--w);border:1px solid var(--bd);color:var(--mid);box-shadow:0 1px 2px rgba(33,27,53,.04)}
+.eco .nd:hover{transform:translateY(-3px);border-color:#cfc6e6;box-shadow:0 12px 28px rgba(33,27,53,.08)}
+.eco .nd .ib{background:var(--lp);color:var(--p2);box-shadow:none}
+.eco .nd p{color:var(--t2)}
+.eco .hub{background:var(--p);box-shadow:0 0 0 10px var(--lp)}
+.eco .cn path{stroke:#cfc6e6;animation:none}
+/* How It Works: refined steps */
+.st4{counter-reset:s;margin-top:48px}
+.stp{counter-increment:s;display:flex;flex-direction:column;align-items:center;margin-top:0;padding:32px 20px 28px}
+.stp .ib{position:static;translate:none;order:0;margin:0 0 18px;width:56px;height:56px;border-radius:16px;transition:background .3s,color .3s,border-color .3s}
+.stp .ib .i{width:26px;height:26px}
+.stp::before{content:"STEP 0" counter(s);order:1;margin-bottom:8px;font:600 11px Lexend,sans-serif;letter-spacing:.12em;color:var(--p)}
+.stp h3{order:2;font-size:21px;margin-bottom:8px}
+.stp p{order:3}
+.stp:hover{box-shadow:inset 0 3px 0 var(--p),0 12px 28px rgba(33,27,53,.07)}
+.stp:hover .ib{background:var(--p);color:#fff;border-color:var(--p)}
+#how .cp{max-width:760px}
+#how .cp p:last-child{margin-top:22px}
+#how .cp strong{display:inline-block;padding:8px 20px;border-radius:999px;background:var(--lp);border:1px solid #e2d9fb;font-size:15px}
+@media(max-width:700px){.st4{margin-top:36px}.stp{padding:26px 16px 22px}}
+/* Integrations diagram polish */
+.integ::before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.10),transparent 70%);pointer-events:none}
+.integ .rg{border-color:rgba(124,58,237,.18)}.integ .rg.b{border-color:rgba(124,58,237,.09)}
+.integ .cn path{stroke:#cdbdf7;stroke-dasharray:4 7;animation-duration:3s}
+.integ .hub{box-shadow:0 0 0 10px var(--lp),0 16px 36px rgba(124,58,237,.28)}
+.integ .hub::after{content:"";position:absolute;inset:-10px;border-radius:44px;border:2px solid rgba(124,58,237,.35);animation:hp 2.8s ease-out infinite;pointer-events:none}
+@keyframes hp{from{transform:scale(1);opacity:.8}to{transform:scale(1.45);opacity:0}}
+.integ .bt{border:3px solid #fff;box-shadow:0 10px 24px rgba(33,27,53,.18),0 0 0 1px rgba(33,27,53,.06);transition:transform .25s}
+.integ .it:hover .bt{transform:scale(1.1)}
+.it small{color:var(--mid);transition:color .2s,border-color .2s}.it:hover small{color:var(--p);border-color:#cfc6e6}
+.stp::before{display:none}
+#how .cp p:last-child{margin-top:12px}
+#how .cp strong{display:inline;padding:0;border:0;background:none;font-size:inherit}
+.integ .rg.a{display:none}
+.stp:not(:last-child)::after{width:38px;height:38px;right:-41px;top:50%;translate:0 -50%;background-size:20px}
+@media(max-width:700px){.stp:not(:last-child)::after{display:none!important}}
+/* Ecosystem: elbow connectors that meet each card's centre */
+.eco .cn path{stroke:#d5c9fa;stroke-width:1.5;stroke-dasharray:none;stroke-linejoin:round;animation:none}
+.eco .nd::after{content:"";position:absolute;top:50%;width:9px;height:9px;border-radius:50%;background:var(--w);border:2px solid var(--p);translate:0 -50%}
+#ecoL .nd::after{right:-5px}#ecoR .nd::after{left:-5px}
+@media(max-width:1024px){.eco .nd::after{display:none}}
+.stp{transition:opacity .7s ease,transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .35s}
+.stp:hover{transform:translateY(-10px);box-shadow:inset 0 3px 0 var(--p),0 22px 44px rgba(33,27,53,.12)}
+.stp .ib{transition:background .3s,color .3s,border-color .3s,transform .35s cubic-bezier(.2,.8,.2,1)}
+.stp:hover .ib{transform:translateY(-4px) scale(1.1) rotate(-6deg)}
+.stp h3{transition:color .3s}.stp:hover h3{color:var(--p2)}
+/* Ecosystem connectors drawn in CSS so they always meet each card's centre */
+.eco .cn{display:none}
+.eco .col{position:relative}
+.eco .col::after{content:"";position:absolute;top:calc((100% - 40px)/6);bottom:calc((100% - 40px)/6);width:2px;background:#d5c9fa}
+#ecoL::after{right:-28px}#ecoR::after{left:-28px}
+.eco .nd::before{content:"";position:absolute;top:50%;height:2px;width:28px;background:#d5c9fa;translate:0 -50%}
+#ecoL .nd::before{right:-28px}#ecoR .nd::before{left:-28px}
+#ecoL .nd:nth-child(2)::before{right:-54px;width:54px}#ecoR .nd:nth-child(2)::before{left:-54px;width:54px}
+@media(max-width:1024px){.eco .col::after,.eco .nd::before{display:none}}
+
+/* Solutions: balanced tabs + slightly tighter panel */
+.wtabs{gap:14px}
+.wtab{padding:18px 20px}
+.wpanel{min-height:0;padding:32px;gap:16px}
+.wpanel h3{font-size:32px}
+.wpanel ul li{margin:10px 0}
+
+
+
+
+/* Ecosystem: curved connectors drawn from real positions (desktop) */
+@media(min-width:1025px){
+  .eco .col::after,.eco .nd::before{display:none!important}
+  .eco .cn{display:block;z-index:0;overflow:visible}
+  .eco .cn path{fill:none;stroke:#cdbdf7;stroke-width:2;stroke-linecap:round;stroke-dasharray:none;animation:none;transition:stroke .3s,stroke-width .3s;vector-effect:none}
+  .eco .cn path.on{stroke:var(--p);stroke-width:3;filter:drop-shadow(0 0 4px rgba(124,58,237,.45))}
+}
+
+/* Ecosystem: keep cards in place so dots stay on the curve ends */
+.eco .nd:hover,.eco .nd.cur{transform:none!important}
+.eco .nd::after{transition:background .3s,box-shadow .3s}
+.eco .nd.cur::after,.eco .nd:hover::after{transform:none;background:var(--p);box-shadow:0 0 0 4px rgba(124,58,237,.2)}
+.logo em{background:none!important;width:36px;height:36px}
+.sd .logo em{width:26px;height:26px}
+.hub{background:#fff!important}
+.hub em{width:70%;height:70%}
+.eco .hub{background:#fff!important}
+.fin .art em img{width:90px;height:90px}
+.logo em img{border-radius:8px}
+img,svg,video{max-width:100%}
+@media(max-width:700px){
+  .c{padding:0 18px}
+  h1{font-size:clamp(32px,9vw,44px)}
+  h2{font-size:clamp(26px,7vw,34px)}
+  .hero{padding-top:92px}
+  .lead,.cp{font-size:15px}
+  .logo{font-size:22px}
+  .logo em{width:32px;height:32px}
+  .nav .c{height:64px}
+  .hub{width:100px;height:100px;border-radius:28px}
+  .integ .hub{width:92px;height:92px}
+  .big2{width:140px;height:140px}
+  .wpanel{padding:22px}
+  .wpanel h3{font-size:24px}
+  .pc .price b{font-size:36px}
+  .fin h2{font-size:26px}
+  .fin .art em{width:110px;height:110px}
+  .fin .art em img{width:64px;height:64px}
+  .tg .tc{padding:22px}
+  .car .slides i{height:70px;font-size:18px}
+  .pos{min-height:280px}
+  .pos h3{font-size:26px}
+  .cl{padding:10px;overflow-x:auto}
+  .btn{padding:12px 22px}
+  .top{right:14px}
+}
+@media(max-width:380px){
+  .act{gap:10px}.act .btn{padding:8px 12px;font-size:13px}.act .btn em{display:none}
+  .gr .th{width:16px;height:16px}
+  .stp{padding:22px 14px}
+  .st4{grid-template-columns:1fr}
+}
+.links .mcta{display:none}
+@media(max-width:1024px){
+  .nav.op .links .mcta{display:inline-flex;justify-content:center;color:#fff;margin-top:6px}
+  .nav.op .links .mcta:hover{color:#fff}
+}
+.pill{white-space:nowrap}
+@media(max-width:700px){
+  .pill{font-size:12px;padding:6px 12px;gap:6px;max-width:100%}
+  .pill .i{width:14px;height:14px}
+}
+@media(max-width:360px){
+  .pill{font-size:10.5px;padding:6px 10px;gap:5px}
+  .pill .i{width:12px;height:12px}
+}
+</style></head><body>
+<svg class="hid" aria-hidden="true"><defs>
+<symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9l1-5h14l1 5M4 9v11h16V9M4 9a2.7 2.7 0 005.3 0 2.7 2.7 0 005.4 0A2.7 2.7 0 0020 9M10 20v-6h4v6"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16v4M17 18h4"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+<symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 001 1h3l8 5V5L7 10H4a1 1 0 00-1 1zM19 9a4 4 0 010 6"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-5M12 16V8M16 16v-3"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.5"/><path d="M21 16l-5-5-9 9"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></symbol>
+<symbol id="i-tri" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol>
+<symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 2c3 2.2 4.5 5.2 4.5 9v4h-9v-4c0-3.8 1.5-6.8 4.5-9z"/><circle cx="12" cy="9" r="1.6"/><path d="M7.5 12.5L4.5 15.5v3.5l3-1.5M16.5 12.5l3 3v3.5l-3-1.5M10 19l2 3 2-3"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-4 3-6 7-6s7 2 7 6M17 5a3.5 3.5 0 010 7M22 20c0-3-2-5-4-5.5"/></symbol>
+<symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M12 9v12M3 14h18M12 9c-3 0-4-5-1-5 2 0 1 5 1 5zm0 0c3 0 4-5 1-5-2 0-1 5-1 5z"/></symbol>
+<symbol id="i-crown" viewBox="0 0 24 24"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="i-chevr" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></symbol>
+<symbol id="i-q" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 115 0c0 2-2.5 2-2.5 4M12 17h.01"/></symbol>
+<symbol id="i-sec" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24"><path d="M7 7c-2 1-3 3-3 6v4h5v-5H6c0-2 1-3 2-3zM17 7c-2 1-3 3-3 6v4h5v-5h-3c0-2 1-3 2-3z"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.5 5.7 21l1.5-7L2 9.3l7-.8z"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></symbol>
+<symbol id="i-meta" viewBox="0 0 24 24"><path d="M6 16c-2.5 0-3.5-8 .5-8 3 0 6 8 9 8 4 0 3-8 0-8-3 0-6 8-9.5 8z"/></symbol>
+<symbol id="i-tt" viewBox="0 0 24 24"><path d="M14 4v10.5a3.5 3.5 0 11-3.5-3.5M14 4c0 2.5 2 4 4.5 4"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+</defs></svg>
+<header class="nav" id="nav"><div class="c"><a class="logo" href="#home"><em data-i="logo"></em>Mavora</a>
+<nav class="links" id="lk" aria-label="Main"><a href="#features">Product <em data-i="chev"></em></a><a href="#solutions">Solutions <em data-i="chev"></em></a><a href="#how">How It Works</a><a href="#pricing">Pricing</a><a href="#faq">Resources <em data-i="chev"></em></a><a class="mcta btn" href="#cta">Get Started <em data-i="arrow"></em></a></nav>
+<div class="act"><a class="lg" href="#cta">Login</a><a class="btn" href="#cta">Get Started <em data-i="arrow"></em></a><button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="lk"><em data-i="menu"></em></button></div></div></header>
+<main>
+<section class="hero" id="home"><div class="c"><div class="rv"><span class="pill"><em data-i="spark"></em>AI-Powered Marketing Automation Platform</span>
+<h1>Automate Your Marketing<br><span>from Idea to Growth.</span></h1>
+<p class="lead">Your all-in-one marketing platform to create content, automate campaigns, manage social media and grow your business</p>
+<div class="cta"><a class="btn" href="#cta">Get Started Free <em data-i="arrow"></em></a><a class="btn o" href="#how"><em data-i="play"></em>Watch 2-Min Demo</a></div></div>
+<div class="hc rv" id="hc">
+<span class="bt hf" data-b="ig" style="left:-18px;top:-44px"></span><span class="bt hf" data-b="in" style="left:-50px;top:56px;animation-delay:-1s"></span><span class="bt hf" data-b="g" style="left:-6px;bottom:-34px;animation-delay:-2s"></span>
+<span class="bt hf" data-b="meta" style="right:-12px;top:-44px;animation-delay:-3s"></span><span class="bt hf" data-b="yt" style="right:-50px;top:64px;animation-delay:-4s"></span><span class="bt hf" data-b="tt" style="right:-10px;bottom:-34px;animation-delay:-5s"></span>
+<div class="dk l"><h3 style="font-size:15px;margin-bottom:8px">Your Marketing Workflow</h3><ul class="wf" id="wf"></ul></div>
+<div class="dk" style="padding:22px"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h3 style="font-size:16px;display:flex;gap:8px;align-items:center"><em data-i="chart"></em>Campaign Performance</h3><span class="tag g2">+42% vs. last month</span></div>
+<svg class="chart" viewBox="0 0 400 170" style="margin-top:8px"><defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C4B0FB" stop-opacity=".45"/><stop offset="1" stop-color="#C4B0FB" stop-opacity="0"/></linearGradient></defs>
+<g stroke="rgba(255,255,255,.14)"><path d="M30 20H390M30 60H390M30 100H390M30 140H390"/></g><g fill="#b9b3cc" font-size="10" font-family="Lexend,sans-serif"><text x="0" y="24">80k</text><text x="0" y="64">60k</text><text x="0" y="104">40k</text><text x="0" y="144">20k</text><text x="50" y="165">Mar</text><text x="130" y="165">Apr</text><text x="210" y="165">May</text><text x="290" y="165">Jun</text><text x="365" y="165">Jul</text></g>
+<path d="M30 130 C70 120 90 100 120 110 S180 90 210 80 S270 100 300 70 S350 40 390 25 V150 H30z" fill="url(#ag)"/><path class="lnp" d="M30 130 C70 120 90 100 120 110 S180 90 210 80 S270 100 300 70 S350 40 390 25"/><circle cx="300" cy="70" r="5" fill="#fff" stroke="#8B5CF6" stroke-width="3"/></svg></div>
+<div class="r"><div class="dk" style="padding:14px"><em class="ib" data-i="users"></em><div><p class="mut">Leads Generated</p><p class="big">12,480</p><span class="up">+28%</span></div></div>
+<div class="dk" style="padding:14px"><em class="ib" data-i="layers"></em><div><p class="mut">ROAS</p><p class="big">4.2×</p><span class="up">+36%</span></div></div></div></div></div></section>
+
+<section id="how" class="alt"><div class="c"><div class="hd rv"><h2>How Mavora Works</h2><p class="sub">One Goal. Your Entire Marketing Workflow.</p>
+<div class="cp"><p>Every business has different marketing goals. Whether you want to launch a new product, reach more customers or build brand awareness, Mavora helps turn your ideas into action.</p><p>Simply share your business goals. Mavora analyses your needs, develops a marketing strategy, prepares creative content and organises campaign execution. You stay in control with review and approval options while Mavora helps you track progress and discover new opportunities.</p><p><strong>Understand. Plan. Create. Launch. Grow.</strong></p></div></div>
+<div class="st4" id="st4"></div></div></section>
+
+<section id="features"><div class="c"><div class="hd rv"><h2>Mavora Marketing Ecosystem</h2><p class="sub">Everything Your Marketing Needs, Working Together.</p>
+<div class="cp"><p>Great marketing takes more than creating posts and publishing them online. It requires the right strategy, consistent content, well-managed campaigns and a clear understanding of what’s working.</p><p>Mavora brings these essential marketing activities into one connected workspace, so you can manage your brand’s digital presence without constantly switching between different tools.</p></div></div>
+<div class="eco rv"><svg class="cn" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M50 50H41V17H30"/><path d="M50 50H30"/><path d="M50 50H41V83H30"/><path d="M50 50H59V17H70"/><path d="M50 50H70"/><path d="M50 50H59V83H70"/></svg>
+<div class="col" id="ecoL"></div><div class="hub"><em data-i="logo"></em></div><div class="col" id="ecoR"></div></div></div></section>
+
+<section class="alt"><div class="c"><div class="hd rv"><h2>AI Creative Studio</h2><p class="sub">Turn Your Ideas Into Content Worth Sharing.</p>
+<div class="cp"><p>Your brand deserves more than ordinary marketing content. With Mavora’s AI Creative Studio, turn simple ideas into eye-catching visuals, engaging social media posts and promotional campaigns.</p><p>Create content for different platforms while maintaining your brand colours, style and identity. From the first design concept to the final creative, everything comes together in one workspace.</p><p><strong>One idea. Multiple creatives. One consistent brand.</strong></p></div></div>
+<div class="col3 rv">
+<div class="wrap"><div class="dk pos"><b class="logo" style="font-size:16px"><em data-i="logo" style="width:26px;height:26px"></em>Mavora</b><div><h3>Grow Your Business Online</h3><p class="mut" style="margin:8px 0 16px">AI-powered marketing for real business growth.</p><a class="btn" href="#cta">Get Started</a></div><span class="bg"><em data-i="rocket"></em></span></div><span class="lab"><em data-i="image"></em>Social Media Posters</span></div>
+<div class="wrap"><div style="display:grid;gap:22px"><div class="dk mini"><span>Marketing Strategy That Works</span><em data-i="target"></em></div><div class="dk mini lt"><span>Run High-Impact Ad Campaigns</span><em data-i="megaphone"></em></div><div class="dk car"><div class="slides"><i style="background:linear-gradient(180deg,rgba(33,27,53,.1),rgba(33,27,53,.7)),url('https://images.unsplash.com/photo-1759932023688-9fa7516ddc6b?auto=format&fit=crop&q=70&w=400');color:#fff">01</i><i style="background:linear-gradient(180deg,rgba(33,27,53,.1),rgba(33,27,53,.7)),url('https://images.unsplash.com/photo-1548610325-089358621944?auto=format&fit=crop&q=70&w=400');color:#fff">02</i><i style="background:linear-gradient(180deg,rgba(33,27,53,.1),rgba(33,27,53,.7)),url('https://images.unsplash.com/photo-1636647677481-f134fda3f408?auto=format&fit=crop&q=70&w=400');color:#fff">03</i></div><div class="meta"><span>Swipe-Worthy Carousels</span><span class="dots"><s></s><s></s><s></s></span></div></div><div class="dk adc"><span class="tag" style="align-self:flex-start">Limited-Time Offer</span><h3>Ad Creatives That Stop the Scroll</h3><a class="btn" href="#cta">Shop Now</a></div></div><span class="lab"><em data-i="layers"></em>Carousels &amp; Ad Creatives</span></div>
+<div class="wrap"><div class="reel"><div class="pl"><em data-i="tri"></em></div><span class="t">0:30</span></div>
+<div class="dk cap"><h3><em data-i="quote"></em>Captions &amp; Hashtags</h3><div class="ln"></div><div class="ln" style="width:70%"></div><div class="hsh"><span class="tag">#Marketing</span><span class="tag">#Growth</span><span class="tag">#AIContent</span></div></div>
+<div class="dk sw"><s style="background:#8B5CF6"></s><s style="background:#C4B0FB"></s><s style="background:#22d3ee"></s><s style="background:#F0EBFF"></s><b>Aa</b><span class="mut">Brand-Consistent Designs</span></div><span class="lab"><em data-i="play"></em>Reels &amp; Videos</span></div></div><p class="cr">Photos by <a href="https://unsplash.com/@afffect" target="_blank" rel="noopener">Afffect</a>, <a href="https://unsplash.com/@norevisions" target="_blank" rel="noopener">No Revisions</a> and <a href="https://unsplash.com/@benspray" target="_blank" rel="noopener">Ben Spray</a> on <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p></div></section>
+
+<section><div class="c"><div class="hd rv"><h2>Smart Content Calendar</h2><p class="sub">Make Every Post Count. Stay Ahead of Your Content.</p>
+<div class="cp"><p>Never lose track of what to publish or when to publish it. Mavora’s Smart Content Calendar helps you plan your marketing content, organise campaigns and manage publishing schedules across your connected social media accounts.</p><p>See your upcoming posts, manage content in one calendar and keep your publishing organised. Spend less time coordinating posts and more time creating content that connects with your audience.</p><p><strong>Plan your content. Schedule your posts. Keep your brand consistent.</strong></p></div></div>
+<div class="cw rv"><div class="pl2" id="pl2"></div>
+<div class="dk app"><div class="sd"><div class="logo"><em data-i="logo"></em>Mavora</div><div><em data-i="home"></em>Dashboard</div><div class="on"><em data-i="calendar"></em>Content Calendar</div><div><em data-i="spark"></em>Create Content</div><div><em data-i="megaphone"></em>Campaigns</div><div><em data-i="chart"></em>Analytics</div></div>
+<div class="cl"><div class="ch2"><b>Content Calendar</b><span class="sm">December 2026</span><div class="seg"><span class="on">Month</span><span>Week</span><span>List</span></div></div><div class="gr" id="gr"></div></div></div></div>
+<div class="flow rv"><div><em class="ib" data-i="pencil"></em>Plan</div><div><em class="ib" data-i="spark"></em>Create</div><div><em class="ib" data-i="calendar"></em>Schedule</div><div><em class="ib" data-i="send"></em>Publish</div></div></div></section>
+
+<section class="alt"><div class="c"><div class="hd rv" style="margin-bottom:32px"><h2>AI Marketing Campaigns</h2><p class="sub">Launch Smarter Campaigns. Reach the Right Audience.</p></div>
+<div class="sp"><div class="tx rv"><p>Creating a successful campaign takes more than a good creative. Mavora helps you bring your campaign strategy, audience targeting, content and performance tracking together. Plan campaigns around your business goals, prepare marketing materials and monitor results from one connected workspace.</p></div>
+<div class="dk mock rv"><div class="fl3"><em class="ib" data-i="target"></em><span class="a"><em data-i="arrow"></em></span><em class="ib" data-i="users"></em><span class="a"><em data-i="arrow"></em></span><em class="ib" data-i="megaphone"></em><span class="a"><em data-i="arrow"></em></span><em class="ib" data-i="chart"></em></div>
+<div class="in2"><div style="display:flex;justify-content:space-between;gap:8px"><b>New Product Campaign</b><span class="tag g2">Active</span></div><div class="k3"><div>Reach<b>127.4K</b></div><div>Clicks<b>8.9K</b></div><div>Conversions<b>1.2K</b></div></div><div class="bars"><i style="--h:40%;--d:0s"></i><i style="--h:55%;--d:.1s"></i><i style="--h:48%;--d:.2s"></i><i style="--h:75%;--d:.3s"></i><i style="--h:90%;--d:.4s"></i></div></div>
+<div style="display:flex;gap:10px;justify-content:center;margin-top:14px" id="cb"></div></div></div></div></section>
+
+<section><div class="c"><div class="hd rv" style="margin-bottom:32px"><h2>SEO &amp; Website Growth</h2><p class="sub">Get Found Online. Turn Visitors Into Customers.</p></div>
+<div class="sp"><div class="dk mock rv"><span class="badge"><em data-i="search"></em></span><div class="bar"><b></b><b></b><b></b></div><div class="in2"><b>SEO Performance</b><svg class="chart" viewBox="0 0 300 100"><path class="lnp" d="M0 85 C40 80 60 60 100 62 S160 40 200 35 S260 15 300 8"/></svg></div>
+<div class="k3"><div>Keywords<b>1.8K</b></div><div>Avg. Position<b>12.4</b></div><div>Traffic Growth<b>+56%</b></div></div></div>
+<div class="tx rv"><p>Having a website is only the beginning. Your business needs to reach the right people when they search for products or services like yours. Mavora helps you strengthen your online presence with AI-powered SEO insights and website growth tools.</p><p>Discover relevant keywords, identify website improvement opportunities and track your search performance. Use these insights to improve visibility, attract more relevant visitors and turn your website into a stronger channel for business growth.</p></div></div></div></section>
+
+<section class="alt"><div class="c"><div class="hd rv" style="margin-bottom:32px"><h2>Analytics &amp; Performance Insights</h2><p class="sub">Turn Marketing Data Into Smarter Decisions.</p></div>
+<div class="sp"><div class="tx rv"><p>Track your marketing performance, understand audience engagement and measure campaign results. Mavora turns your data into clear insights to help you make better marketing decisions.</p><ol class="ol"><li><b>Performance Overview:</b> View all your marketing results in one place.</li><li><b>Campaign Analytics:</b> Track reach, engagement and conversions.</li><li><b>Audience Insights:</b> Understand your audience’s behaviour.</li><li><b>Growth Reports:</b> Monitor progress and discover opportunities.</li></ol></div>
+<div class="dk mock rv"><div class="bar"><b></b><b></b><b></b></div><div class="k3"><div>Impressions<b>120K</b></div><div>Engagement<b>5.8%</b></div><div>Clicks<b>3.2K</b></div></div>
+<div class="in2" style="margin-top:12px;display:flex;gap:16px;align-items:center"><svg class="donut" viewBox="0 0 36 36"><circle cx="18" cy="18" r="14" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="5"/><circle cx="18" cy="18" r="14" fill="none" stroke="#C084FC" stroke-width="5" stroke-dasharray="55 88" transform="rotate(-90 18 18)" stroke-linecap="round"/><circle cx="18" cy="18" r="14" fill="none" stroke="#22d3ee" stroke-width="5" stroke-dasharray="20 88" stroke-dashoffset="-58" transform="rotate(-90 18 18)" stroke-linecap="round"/></svg>
+<div style="flex:1"><span class="mut">Engagement trend</span><svg class="chart" viewBox="0 0 300 90"><path class="lnp" d="M0 70 L50 52 L100 58 L150 30 L200 38 L300 8"/></svg></div></div>
+<div class="bars"><i style="--h:60%;--d:0s"></i><i style="--h:80%;--d:.1s"></i><i style="--h:45%;--d:.2s"></i><i style="--h:95%;--d:.3s"></i><i style="--h:70%;--d:.4s"></i></div></div></div></div></section>
+
+<section><div class="c"><div class="hd rv" style="margin-bottom:32px"><h2>AI Automation with Human Control</h2><p class="sub">AI Does the Work. You Stay in Control.</p></div>
+<div class="sp"><div class="dk mock rv"><div class="bar"><b></b><b></b><b></b></div><div class="in2"><b>Approval queue</b><div class="cm"><span>Spring launch carousel</span><span class="tag">Awaiting review</span></div><div class="cm"><span>Weekly reel concept</span><span class="tag g2">Approved</span></div><div class="cm"><span>Festive ad creative</span><span class="tag">Awaiting review</span></div></div><div class="fl3" style="margin-top:14px"><em class="ib" data-i="search"></em><span class="a"><em data-i="arrow"></em></span><em class="ib" data-i="spark"></em><span class="a"><em data-i="arrow"></em></span><em class="ib" data-i="sec"></em><span class="a"><em data-i="arrow"></em></span><em class="ib" data-i="send"></em></div><p class="mut" style="text-align:center">Research · Create · Review · Publish</p></div>
+<div class="tx rv"><p>Let Mavora handle repetitive marketing tasks while you stay in charge of important decisions. Review AI-generated content, approve campaigns and control what gets published or launched.</p><ol class="ol"><li><b>Approval Workflows:</b> Review content before publishing.</li><li><b>Brand Control:</b> Keep your brand identity consistent.</li><li><b>Publishing Permissions:</b> Decide what gets published and when.</li><li><b>Activity Tracking:</b> Stay informed about marketing activities.</li></ol></div></div></div></section>
+
+<section class="alt"><div class="c"><div class="hd rv" style="margin-bottom:32px"><h2>Integrations</h2><p class="sub">All Your Marketing Tools. Connected in One Place.</p></div>
+<div class="sp"><div class="tx rv"><p>Bring your marketing channels and tools together with Mavora. Manage your connected platforms from one workspace and keep your marketing activities organised.</p><ol class="ol"><li><b>Social Media Platforms:</b> Connect your social media accounts in one place.</li><li><b>Marketing Tools:</b> Bring your marketing tools and workflows together.</li><li><b>Centralised Management:</b> Manage all connected channels from one workspace.</li><li><b>Easy Connectivity:</b> Simplify your marketing workflow with seamless connections.</li></ol></div>
+<div class="integ rv"><svg class="cn" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M50 50Q38.5 31.0 15 12"/><path d="M50 50Q61.5 31.0 85 12"/><path d="M50 50Q35.0 50.0 8 50"/><path d="M50 50Q65.0 50.0 92 50"/><path d="M50 50Q38.5 68.0 15 86"/><path d="M50 50Q61.5 68.0 85 86"/></svg><span class="rg a"></span><span class="rg b"></span><div class="hub"><em data-i="logo"></em></div><div class="it" style="left:15%;top:12%"><span class="bt" data-b="g" style="animation-delay:-0s"></span><small>Google</small></div><div class="it" style="left:85%;top:12%"><span class="bt" data-b="meta" style="animation-delay:-1s"></span><small>Meta</small></div><div class="it" style="left:8%;top:50%"><span class="bt" data-b="yt" style="animation-delay:-2s"></span><small>YouTube</small></div><div class="it" style="left:92%;top:50%"><span class="bt" data-b="ig" style="animation-delay:-3s"></span><small>Instagram</small></div><div class="it" style="left:15%;top:86%"><span class="bt" data-b="in" style="animation-delay:-4s"></span><small>LinkedIn</small></div><div class="it" style="left:85%;top:86%"><span class="bt" data-b="ch" style="animation-delay:-5s"></span><small>Analytics</small></div><span class="live"><i></i>All channels in one workspace</span></div></div></div></section>
+
+<section id="solutions"><div class="c"><div class="hd rv"><span class="pill"><em data-i="users"></em>Made for every team size</span><h2>Who can use Mavora?</h2><p class="sub">Built for Every Business Ready to Grow.</p><div class="cp"><p>Whether you’re a startup, growing business or marketing team, Mavora brings the tools you need to manage your digital marketing in one place.</p></div></div><div class="wt rv"><div class="wtabs" role="tablist" aria-label="Audience"><button class="wtab on" role="tab" aria-selected="true" data-k="0"><em class="ib" data-i="rocket"></em><span><b>Startups</b><small>Launch with a strong brand presence</small></span><em class="chv" data-i="chevr"></em></button><button class="wtab" role="tab" aria-selected="false" data-k="1"><em class="ib" data-i="store"></em><span><b>Small Businesses</b><small>Simplify everyday marketing</small></span><em class="chv" data-i="chevr"></em></button><button class="wtab" role="tab" aria-selected="false" data-k="2"><em class="ib" data-i="trend"></em><span><b>Growing Brands</b><small>Scale campaigns and expand reach</small></span><em class="chv" data-i="chevr"></em></button><button class="wtab" role="tab" aria-selected="false" data-k="3"><em class="ib" data-i="users"></em><span><b>Marketing Teams</b><small>Plan, create and manage together</small></span><em class="chv" data-i="chevr"></em></button></div><div class="dk wpanel" id="wpanel" role="tabpanel"></div></div><div class="wb rv"><div><em class="ib" data-i="layers"></em><span><b>One workspace</b>Every channel in one place</span></div><div><em class="ib" data-i="sec"></em><span><b>You stay in control</b>Review before anything goes live</span></div><div><em class="ib" data-i="spark"></em><span><b>On-brand, always</b>Consistent colours and style</span></div><div><em class="ib" data-i="trend"></em><span><b>Grows with you</b>Move up plans as you scale</span></div></div></div></section>
+
+<section id="pricing" class="alt"><div class="c"><div class="hd rv"><h2>Pricing Plans</h2><p class="sub">Choose the Right Plan for Your Growth.</p><div class="cp"><p>Whether you’re starting out or managing a growing business, Mavora offers flexible plans to match your marketing needs. Choose the features and support that fit your goals.</p></div></div>
+<div class="pg rv" id="pg"></div></div></section>
+
+<section><div class="c"><div class="hd rv"><h2>Trusted by Businesses. Driven by Results.</h2><p class="sub">Real Experiences. Smarter Marketing. Better Growth</p><div class="rate"><span id="rs"></span>Loved by marketers, founders and growth teams</div></div>
+<div class="tg rv" id="tg"></div></div></section>
+
+<section id="faq" class="alt"><div class="c"><div class="hd rv"><h2>Frequently Asked Questions</h2><p class="sub">Got Questions? We’ve Got Answers.</p></div>
+<div class="fqw"><div class="fqi rv"><div class="big2"><em data-i="q"></em></div></div><div class="rv" id="fq"></div></div></div></section>
+
+<section id="cta"><div class="c"><div class="hd rv"><h2>Get Started with Mavora</h2><p class="sub">Ready to Make Marketing Smarter?</p></div>
+<div class="fin rv"><div class="art"><em data-i="rocket"></em></div><div><h2>Turn Your Marketing into Real <span>Business Growth</span></h2><p>Create, automate and scale your marketing with Mavora’s AI-powered platform.</p><div style="display:flex;gap:16px;flex-wrap:wrap"><a class="btn" href="#pricing">Get Started Free <em data-i="arrow"></em></a><a class="btn o" href="#how"><em data-i="play"></em>Watch Demo</a></div></div></div></div></section>
+</main>
+<footer><div class="c"><div class="fg4"><div><a class="logo" href="#home"><em data-i="logo"></em>Mavora</a><p style="font:500 22px/1.3 Lora,serif;margin-top:16px">Smarter Marketing.<br>Simplified Growth.</p><div class="so"><a href="#home" aria-label="LinkedIn">in</a><a href="#home" aria-label="Instagram"><em data-i="ig"></em></a><a href="#home" aria-label="YouTube"><em data-i="play"></em></a><a href="#home" aria-label="X"><em data-i="x"></em></a></div></div>
+<div><h4>Quick Links</h4><ul><li><em data-i="chevr"></em><a href="#home">Home</a></li><li><em data-i="chevr"></em><a href="#home">About Us</a></li><li><em data-i="chevr"></em><a href="#features">Features</a></li><li><em data-i="chevr"></em><a href="#pricing">Pricing</a></li><li><em data-i="chevr"></em><a href="#cta">Contact</a></li></ul></div>
+<div><h4>Product</h4><ul><li><em data-i="spark"></em><a href="#features">AI Creative Studio</a></li><li><em data-i="layers"></em><a href="#features">Campaign Management</a></li><li><em data-i="calendar"></em><a href="#features">Content Calendar</a></li><li><em data-i="chart"></em><a href="#features">Analytics</a></li></ul></div>
+<div><h4>Get in Touch</h4><ul><li><em data-i="mail"></em><a href="mailto:hello@mavora.ai">hello@mavora.ai</a></li><li><em data-i="users"></em><a href="#home">linkedin.com/company/mavora</a></li><li><em data-i="ig"></em><a href="#home">instagram.com/mavora.ai</a></li></ul></div></div>
+<div class="ft"><span>© 2026 Mavora. All rights reserved.</span><span><a href="#home">Privacy Policy</a><a href="#home">Terms of Service</a><a href="#home">Cookies</a></span></div></div></footer><button class="top" id="top" aria-label="Back to top"><em data-i="up"></em></button>
+<script>
+(function(){
+var d=document,nav=d.getElementById('nav');
+function I(n){if(n=='logo')return LOGO;return '<svg class="i"'+(n=='tri'?' style="fill:currentColor"':'')+' aria-hidden="true"><use href="#i-'+n+'"/></svg>'}
+function $(i){return d.getElementById(i)}
+var LOGO='<img src="logo.png" alt="Mavora" style="width:100%;height:100%;object-fit:contain;display:block">';
+var BR={ig:['linear-gradient(135deg,#F9A03F,#E1306C,#7B3FE4)',I('ig')],in:['#0A66C2','in'],g:['#4285F4','G'],meta:['#0866FF',I('meta')],yt:['#FF0000',I('tri')],tt:['#111',I('tt')],ch:['#211B35',I('chart')]};
+d.querySelectorAll('[data-b]').forEach(function(e){var b=BR[e.getAttribute('data-b')];e.style.background=b[0];e.innerHTML=b[1]});
+$('wf').innerHTML=[['pencil','Create Content'],['calendar','Schedule & Publish'],['megaphone','Run Campaigns'],['chart','Track Performance']].map(function(x){return '<li><em class="ib" data-i="'+x[0]+'"></em>'+x[1]+'<span class="ok">'+I('check')+'</span></li>'}).join('');
+$('st4').innerHTML=[['search','Understand','Analyse your business and audience.'],['calendar','Plan','Build a marketing strategy.'],['play','Create &amp; Launch','Generate content and campaigns for approval.'],['trend','Grow','Track results and improve performance.']].map(function(x){return '<div class="dk stp rv"><em class="ib" data-i="'+x[0]+'"></em><h3>'+x[1]+'</h3><p>'+x[2]+'</p></div>'}).join('');
+function N(x){return '<div class="dk nd"><em class="ib" data-i="'+x[0]+'"></em><div><h3>'+x[1]+'</h3><p>'+x[2]+'</p></div></div>'}
+$('ecoL').innerHTML=[['target','Strategy &amp; Research','Understand your market, audience and opportunities.'],['image','Content Creation','Generate high-quality posters, videos and content that fits your brand.'],['megaphone','Social Media Management','Plan, publish and manage your social presence.']].map(N).join('');
+$('ecoR').innerHTML=[['gear','Campaign Automation','Run multi-channel campaigns on autopilot.'],['search','SEO &amp; Website Growth','Improve visibility, drive traffic and grow conversions.'],['chart','Analytics &amp; Insights','Track performance and get smart, actionable insights.']].map(N).join('');
+$('pl2').innerHTML=[['image','Instagram Posts'],['users','Facebook Posts'],['layers','LinkedIn Updates'],['play','Reels &amp; Videos']].map(function(x){return '<div class="dk"><em class="ib" data-i="'+x[0]+'"></em>'+x[1]+'</div>'}).join('');
+var ev={1:['ig','Published'],3:['in','Scheduled'],5:['yt','Scheduled'],8:['f','Scheduled'],10:['ig','Scheduled'],12:['yt','Scheduled'],15:['in','Scheduled'],17:['ig','Scheduled'],19:['yt','Scheduled'],22:['f','Scheduled'],24:['ig','Scheduled'],29:['in','Scheduled']},cl={ig:'#E1306C',in:'#0A66C2',yt:'#FF0000',f:'#0866FF'},h='';
+['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].forEach(function(x){h+='<div class="h">'+x+'</div>'});
+for(var k=0;k<2;k++)h+='<div></div>';
+for(var n=1;n<=31;n++){var e=ev[n],g='';if(e){g=e[0]=='ig'?I('ig'):e[0]=='yt'?I('tri'):e[0]=='f'?'f':'in';h+='<div><span class="dn">'+n+'</span><div class="th" style="--d:'+(n*.04)+'s;background:'+cl[e[0]]+'">'+g+'</div><span class="st2'+(e[1]=='Scheduled'?' s':'')+'">'+e[1]+'</span></div>'}else h+='<div><span class="dn">'+n+'</span></div>'}
+$('gr').innerHTML=h;
+$('cb').innerHTML=['ig','meta','yt','in','g'].map(function(k){var b=BR[k];return '<span style="width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font:600 14px Lexend,sans-serif;background:'+b[0]+'">'+b[1].replace('class="i"','class="i" style="width:18px;height:18px"')+'</span>'}).join('');
+var PL=[{n:'Starter',d:'For startups',m:0,cta:'Get started free',f:['AI content creation','Basic scheduling','Performance overview']},{n:'Growth',d:'For growing brands',m:2499,inc:'Starter',cta:'Choose Growth',rec:1,f:['Advanced AI tools','Campaign automation','SEO insights','Detailed analytics']},{n:'Business',d:'For marketing teams',m:6999,inc:'Growth',cta:'Choose Business',f:['Complete AI toolkit','Multi-channel management','Advanced reporting','Team collaboration']}];
+var yr=false,pg=$('pg');function R(n){return '₹'+n.toLocaleString('en-IN')}
+pg.insertAdjacentHTML('beforebegin','<div class="bsw"><div role="group" aria-label="Billing period"><button class="on" data-y="0" aria-pressed="true">Monthly</button><button data-y="1" aria-pressed="false">Yearly <small>Save 20%</small></button></div></div>');
+function drawP(){pg.innerHTML=PL.map(function(p){var v=yr?Math.round(p.m*.8):p.m;return '<div class="pc'+(p.rec?' rec':'')+'">'+(p.rec?'<span class="pop">Most popular</span>':'')+'<h4>'+p.n+'</h4><p class="for">'+p.d+'</p><div class="price"><b>'+R(v)+'</b><span>'+(p.m?'/ month':'')+'</span></div><p class="bill">'+(p.m?(yr?'Billed yearly ('+R(v*12)+')':'Billed monthly'):'Free to start')+'</p>'+(p.inc?'<p class="inc">Everything in '+p.inc+', plus:</p>':'<p class="inc">Includes:</p>')+'<ul>'+p.f.map(function(f){return '<li><em>'+I('check')+'</em>'+f+'</li>'}).join('')+'</ul><a class="btn'+(p.rec?'':' o')+'" href="#cta">'+p.cta+'</a></div>'}).join('')}
+drawP();
+d.querySelectorAll('.bsw button').forEach(function(b){b.onclick=function(){yr=b.getAttribute('data-y')=='1';d.querySelectorAll('.bsw button').forEach(function(x){var o=x==b;x.classList.toggle('on',o);x.setAttribute('aria-pressed',o)});drawP()}});
+var T=[['Mavora saved us hours of manual work. The AI content and scheduling features help us run campaigns faster and get better results.','Arjun V.','Marketing Head, Nexora'],['Our engagement has grown 3x since using Mavora. It’s simple, powerful and brings everything we need in one place.','Priya S.','Founder, GlowBrand'],['A game-changer for our team. From content creation to campaign management, Mavora makes everything seamless.','Karthik M.','Growth Lead, Digitex'],['Mavora has completely transformed our content process. We create campaigns faster and with much better results.','Ananya R.','Marketing Lead, Innovex'],['The AI tools, scheduling and analytics in one place are a game-changer. Our engagement increased by 3x in just 2 months.','Rahul K.','Founder, PixelLabs'],['Easy to use, powerful and super intuitive. Mavora helps our team stay consistent across all social channels.','Sneha M.','Growth Manager, Brightly']];
+var st='<span class="stars" aria-label="5 stars">'+I('star').repeat(5)+'</span>';
+var tags=['Hours saved','3× engagement','Seamless workflow','Faster campaigns','3× engagement','Consistent branding'];
+$('rs').innerHTML=st;$('rs').className='';
+$('tg').innerHTML=T.map(function(t,k){return '<div class="tc"><div class="row"><span class="tag">'+tags[k]+'</span>'+st+'</div><p>'+t[0]+'</p><div class="by"><span class="av">'+t[1][0]+'</span><div><b>'+t[1]+'</b><span>'+t[2]+'</span></div></div></div>'}).join('');
+var F=[['spark','What is Mavora?','Mavora is an AI-powered platform for managing your digital marketing, from content creation and scheduling to campaign tracking and performance analytics.'],['image','Can Mavora create social media content?','Yes. Mavora can generate social media posts, creatives and captions using AI, customized for your brand, audience and campaign goals.'],['calendar','Can I schedule and publish posts?','Yes. You can plan, schedule and publish content directly from Mavora to your connected social media platforms.'],['layers','Can I manage multiple campaigns?','Yes. You can create, track and manage multiple campaigns from one central workspace, with performance insights for each campaign.'],['gift','Is there a free plan?','Yes. You can get started free and move to a paid plan whenever your business needs more features.']];
+var fq=$('fq');
+F.forEach(function(f,i){var q=d.createElement('div');q.className='q'+(i?'':' o');q.innerHTML='<h3><button aria-expanded="'+(i?'false':'true')+'" aria-controls="a'+i+'"><em class="ib" data-i="'+f[0]+'"></em><span>'+f[1]+'</span><em class="ch" data-i="chev"></em></button></h3><div class="a2" id="a'+i+'" role="region"><div><p>'+f[2]+'</p></div></div>';fq.appendChild(q);
+var b=q.querySelector('button');b.onclick=function(){var o=!q.classList.contains('o');q.classList.toggle('o',o);b.setAttribute('aria-expanded',o)}});
+d.querySelectorAll('em[data-i]').forEach(function(e){e.innerHTML=I(e.getAttribute('data-i'));e.removeAttribute('data-i')});
+function sc(){nav.classList.toggle('sc',scrollY>10)}addEventListener('scroll',sc,{passive:true});sc();
+var mb=$('mb');mb.onclick=function(){var o=nav.classList.toggle('op');mb.setAttribute('aria-expanded',o)};
+d.querySelectorAll('#lk a').forEach(function(a){a.onclick=function(){nav.classList.remove('op');mb.setAttribute('aria-expanded',false)}});
+var els=d.querySelectorAll('.rv,.flow');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+els.forEach(function(e){io.observe(e)});
+})();
+</script><script>(function(){var D=[["rocket", "Startups", "Launch with a strong brand presence", "Build your brand and reach new customers without needing a full marketing team.", ["AI content creation", "Basic scheduling", "Performance overview"], ["Create content", "Schedule posts", "Track results"], "Starter"], ["store", "Small Businesses", "Simplify everyday marketing", "Take the daily effort out of posting, planning and keeping your channels active.", ["Ready-to-share creatives", "Simple content calendar", "Clear results at a glance"], ["Plan calendar", "Publish", "See results"], "Starter"], ["trend", "Growing Brands", "Scale campaigns and expand reach", "Manage campaigns, track what works and grow your audience across channels.", ["Campaign automation", "SEO insights", "Detailed analytics"], ["Launch campaigns", "Improve SEO", "Analyse growth"], "Growth"], ["users", "Marketing Teams", "Plan, create and manage together", "Bring your team into one workspace with approvals and consistent branding.", ["Multi-channel management", "Approval workflows", "Team collaboration"], ["Create", "Approve", "Publish together"], "Business"]];
+function I(n){return '<svg class="i" aria-hidden="true"><use href="#i-'+n+'"/></svg>'}
+var p=document.getElementById('wpanel'),t=document.querySelectorAll('.wtab');
+function R(k,a){var d=D[k];p.innerHTML='<div class="wp-top"><em class="ib">'+I(d[0])+'</em><span class="tag">'+d[6]+' plan</span></div><h3>'+d[1]+'</h3><p class="wd">'+d[3]+'</p><ul>'+d[4].map(function(x){return '<li><em>'+I('check')+'</em>'+x+'</li>'}).join('')+'</ul><div class="wsteps">'+d[5].map(function(x){return '<span>'+x+'</span>'}).join(I('arrow'))+'</div><a class="btn" href="#pricing">Explore '+d[6]+' plan '+I('arrow')+'</a>';
+t.forEach(function(b,i){b.classList.toggle('on',i==k);b.setAttribute('aria-selected',i==k)});
+if(a){p.classList.remove('sw2');void p.offsetWidth;p.classList.add('sw2')}}
+t.forEach(function(b){b.onclick=function(){R(+b.getAttribute('data-k'),1)}});R(0,0)})();</script><script>(function(){
+var t=document.getElementById('top');function f(){t.classList.toggle('show',scrollY>600)}
+addEventListener('scroll',f,{passive:true});f();
+t.onclick=function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+var w=document.querySelector('.wt');if(!w)return;
+var tabs=[].slice.call(w.querySelectorAll('.wtab')),cur=0;
+w.insertAdjacentHTML('beforebegin','<p class="whint"><i></i>Tap any audience to explore</p>');
+tabs.forEach(function(b,i){b.addEventListener('click',function(e){cur=i;if(e.isTrusted)w.classList.remove('auto','go')})});
+w.addEventListener('animationend',function(e){if(e.animationName=='wpb'&&w.classList.contains('auto')){cur=(cur+1)%tabs.length;tabs[cur].click()}});
+if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
+var done=false;new IntersectionObserver(function(en){en.forEach(function(e){if(done)return;if(e.isIntersecting){w.classList.add('auto')}else{w.classList.remove('auto')}})},{threshold:.4}).observe(w);
+w.addEventListener('click',function(e){if(e.isTrusted)done=true},true);
+})();</script>
+
+<!-- ===== NEW: Auto-cycling highlight (How It Works + Ecosystem) ===== -->
+<script>(function(){
+var DELAY=3500; /* 2000 = 2 sec, 1000 = 1 sec */
+
+var css=document.createElement('style');
+css.textContent=
+'.stp.cur{transform:translateY(-10px);border-color:#cfc6e6;box-shadow:inset 0 3px 0 var(--p),0 22px 44px rgba(33,27,53,.12)}'+
+'.stp.cur .ib{background:var(--p);color:#fff;border-color:var(--p);transform:translateY(-4px) scale(1.1) rotate(-6deg)}'+
+'.stp.cur h3{color:var(--p2)}'+
+'.eco .nd{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .3s}'+
+'.eco .nd .ib{transition:background .3s,color .3s,transform .35s cubic-bezier(.2,.8,.2,1)}'+
+'.eco .nd h3{transition:color .3s}'+
+'.eco .nd::before{transition:background .3s}'+
+'.eco .nd::after{transition:background .3s,transform .3s}'+
+'.eco .nd.cur{transform:translateY(-6px);border-color:var(--p);box-shadow:0 18px 40px rgba(124,58,237,.2)}'+
+'.eco .nd.cur .ib{background:var(--p);color:#fff;transform:scale(1.1) rotate(-6deg)}'+
+'.eco .nd.cur h3{color:var(--p2)}'+
+'.eco .nd.cur::before{background:var(--p)}'+
+'.eco .nd.cur::after{background:var(--p);transform:scale(1.35)}'+
+'.eco .hub{transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s}'+
+'.eco.hl .hub{transform:scale(1.07);box-shadow:0 0 0 14px var(--lp),0 18px 40px rgba(124,58,237,.35)}';
+document.head.appendChild(css);
+
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+function cycle(box,cards,onChange){
+  if(!box||!cards.length||reduce)return;
+  var i=-1,timer=null,paused=false;
+  function show(n){
+    cards.forEach(function(c,k){c.classList.toggle('cur',k===n)});
+    if(onChange)onChange(n>=0);
+  }
+  function tick(){if(paused)return;i=(i+1)%cards.length;show(i)}
+  function start(){if(!timer){tick();timer=setInterval(tick,DELAY)}}
+  function stop(){clearInterval(timer);timer=null;show(-1)}
+  /* hovering a card highlights that exact card and pauses the cycle */
+  cards.forEach(function(c,k){
+    c.addEventListener('mouseenter',function(){paused=true;i=k;show(k)});
+  });
+  /* when the mouse leaves, continue from the last hovered card */
+  box.addEventListener('mouseleave',function(){
+    paused=false;
+    if(timer){clearInterval(timer);timer=setInterval(tick,DELAY)}
+  });
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(en){
+      en.forEach(function(e){e.isIntersecting?start():stop()});
+    },{threshold:.4}).observe(box);
+  }else{start()}
+}
+
+var how=document.getElementById('st4');
+if(how)cycle(how,[].slice.call(how.querySelectorAll('.stp')));
+
+var eco=document.querySelector('.eco');
+if(eco){
+  var L=[].slice.call(document.querySelectorAll('#ecoL .nd')),
+      R=[].slice.call(document.querySelectorAll('#ecoR .nd')),
+      order=[];
+  for(var k=0;k<Math.max(L.length,R.length);k++){
+    if(L[k])order.push(L[k]);
+    if(R[k])order.push(R[k]);
+  }
+  cycle(eco,order,function(on){eco.classList.toggle('hl',on)});
+}
+})();</script>
+<script>(function(){
+var eco=document.querySelector('.eco');if(!eco)return;
+var svg=eco.querySelector('svg.cn'),hub=eco.querySelector('.hub');
+var L=[].slice.call(eco.querySelectorAll('#ecoL .nd')),R=[].slice.call(eco.querySelectorAll('#ecoR .nd')),cards=L.concat(R),paths=[];
+var NS='http://www.w3.org/2000/svg';
+function build(){
+  while(svg.firstChild)svg.removeChild(svg.firstChild);
+  svg.removeAttribute('preserveAspectRatio');paths=[];
+  cards.forEach(function(){var p=document.createElementNS(NS,'path');svg.appendChild(p);paths.push(p)});
+}
+function pos(el){var x=0,y=0,n=el;while(n&&n!==eco){x+=n.offsetLeft;y+=n.offsetTop;n=n.offsetParent}return{x:x,y:y,w:el.offsetWidth,h:el.offsetHeight}}
+function draw(){
+  if(innerWidth<=1024)return;
+  var W=eco.offsetWidth,H=eco.offsetHeight,h=pos(hub),hy=h.y+h.h/2;
+  svg.setAttribute('viewBox','0 0 '+W+' '+H);
+  cards.forEach(function(c,k){
+    var q=pos(c),left=k<L.length,dy=q.y+q.h/2;
+    var dx=left?q.x+q.w:q.x;
+    var sy=hy+Math.max(-1,Math.min(1,(dy-hy)/(h.h*1.2)))*h.h*.3;
+    var sx=left?h.x+6:h.x+h.w-6;
+    var m=(sx+dx)/2;
+    paths[k].setAttribute('d','M'+sx+' '+sy+'C'+m+' '+sy+' '+m+' '+dy+' '+dx+' '+dy);
+  });
+  mark();
+}
+function mark(){paths.forEach(function(p,k){p.classList.toggle('on',cards[k].classList.contains('cur'))})}
+build();draw();
+addEventListener('resize',draw);addEventListener('load',draw);
+if(window.ResizeObserver)new ResizeObserver(draw).observe(eco);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+if(window.MutationObserver){var mo=new MutationObserver(mark);cards.forEach(function(c){mo.observe(c,{attributes:true,attributeFilter:['class']})})}
+})();</script>
+</body></html>
